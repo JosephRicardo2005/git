@@ -1,0 +1,16 @@
+.caja{
+    border: solid 1px red;
+    height: 400px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+
+
+}
+#mover{
+    border: solid 1px blueviolet;
+    grid-column: 4;
+    grid-row: 4;
+    
+}
